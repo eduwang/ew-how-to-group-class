@@ -541,9 +541,6 @@ async function displayGroups(groups, groupInfo, numGroups) {
         <div id="projectModalBody"></div>
       </div>
     </div>
-    <footer class="app-footer">
-      <p>Made by Hyowon Wang</p>
-    </footer>
   `;
 
   document.querySelector('#app').innerHTML = html;
@@ -682,8 +679,9 @@ async function handleProjectSave() {
   const projectUrl = document.querySelector('#modalProjectUrl').value.trim();
 
   try {
-    // 학생 정보 업데이트 (studentCode가 있는 경우)
-    if (currentUserData?.studentCode) {
+    // 1. students 컬렉션 업데이트 시도
+    if (currentUserData.studentCode) {
+      console.log('Attempting to update students collection...'); // 로그 추가
       const studentRef = doc(db, 'students', currentUserData.studentCode);
       await updateDoc(studentRef, {
         projectTopic,
@@ -691,9 +689,11 @@ async function handleProjectSave() {
         projectUrl,
         updatedAt: new Date().toISOString()
       });
+      console.log('Successfully updated students collection!'); // 로그 추가
     }
 
-    // 사용자 정보도 업데이트 (연결되어 있는 경우)
+    // 2. users 컬렉션 업데이트 시도
+    console.log('Attempting to update users collection...'); // 로그 추가
     const userRef = doc(db, 'users', currentUser.uid);
     await updateDoc(userRef, {
       projectTopic,
@@ -701,6 +701,7 @@ async function handleProjectSave() {
       projectUrl,
       updatedAt: new Date().toISOString()
     });
+    console.log('Successfully updated users collection!'); // 로그 추가
 
     // 사용자 데이터 업데이트
     currentUserData = await loadUserData();
