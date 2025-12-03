@@ -1024,22 +1024,375 @@ button:focus-visible {
 
 @media (prefers-color-scheme: light) {
   :root {
-    color: #213547;
-    background-color: #ffffff;
-  }
-  a:hover {
-    color: #747bff;
-  }
-  button {
-    background-color: #f9f9f9;
+    color: #1a1a1a;
+    background-color: #f5f5f5;
   }
   
+  a {
+    color: #646cff;
+  }
+  
+  a:hover {
+    color: #535bf2;
+  }
+  
+  button {
+    background-color: #f9f9f9;
+    color: #1a1a1a;
+    border-color: #e0e0e0;
+  }
+  
+  button:hover {
+    border-color: #646cff;
+    background-color: #f0f0f0;
+  }
+  
+  /* 로그인 카드 */
+  .login-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .login-card input {
+    border: 1px solid #d0d0d0;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  
+  .login-card input:focus {
+    border-color: #646cff;
+    box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+  }
+  
+  /* 대시보드 카드 */
+  .dashboard-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .user-info {
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .user-avatar {
+    border: 2px solid #e0e0e0;
+  }
+  
+  .user-email {
+    color: #666;
+  }
+  
+  .group-info {
+    color: #666;
+  }
+  
+  .form-section input,
+  .form-section textarea {
+    border: 1px solid #d0d0d0;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  
+  .form-section input:focus,
+  .form-section textarea:focus {
+    border-color: #646cff;
+    box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+  }
+  
+  .form-section label {
+    color: #333;
+  }
+  
+  .view-btn,
+  .cancel-btn {
+    background-color: #f5f5f5;
+    color: #1a1a1a;
+    border: 1px solid #d0d0d0;
+  }
+  
+  .view-btn:hover,
+  .cancel-btn:hover {
+    background-color: #e8e8e8;
+    border-color: #b0b0b0;
+  }
+  
+  /* 메인 헤더 */
+  .main-header {
+    background: #ffffff;
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  }
+  
+  .course-name {
+    color: #666;
+  }
+  
+  .dashboard-description {
+    color: #555;
+  }
+  
+  .header-btn {
+    background-color: #f5f5f5;
+    color: #1a1a1a;
+    border: 1px solid #d0d0d0;
+  }
+  
+  .header-btn:hover {
+    background-color: #e8e8e8;
+    border-color: #b0b0b0;
+  }
+  
+  /* 뷰어 페이지 */
+  .group-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .group-card h2 {
+    color: #1a1a1a;
+    border-bottom: 2px solid #646cff;
+  }
+  
+  .group-info-display-viewer {
+    background: rgba(100, 108, 255, 0.08);
+    border-left: 3px solid #646cff;
+  }
+  
+  .group-info-desc {
+    color: #333;
+  }
+  
+  .empty-group {
+    color: #888;
+  }
+  
+  .member-item {
+    background: #f8f8f8;
+    border: 1px solid #e8e8e8;
+  }
+  
+  .member-item:hover {
+    background: rgba(100, 108, 255, 0.1);
+    border-color: #646cff;
+  }
+  
+  .member-name {
+    color: #1a1a1a;
+  }
+  
+  /* 모달 */
+  .modal {
+    background-color: rgba(0, 0, 0, 0.5);
+  }
+  
+  .modal-content {
+    background-color: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  .close {
+    color: #888;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: #1a1a1a;
+  }
+  
+  .detail-item {
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .detail-item strong {
+    color: #646cff;
+  }
+  
+  .detail-item p {
+    color: #333;
+  }
+  
+  /* 관리자 페이지 */
+  .admin-controls {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .control-group label {
+    color: #333;
+  }
+  
+  .control-group input {
+    border: 1px solid #d0d0d0;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  
+  .control-group input:focus {
+    border-color: #646cff;
+    box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+  }
+  
+  .group-editor-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .group-header h3 {
+    color: #1a1a1a;
+  }
+  
+  .member-count {
+    background: rgba(100, 108, 255, 0.15);
+    color: #646cff;
+  }
+  
+  .group-members {
+    background: #f8f8f8;
+    border: 1px solid #e8e8e8;
+  }
+  
+  .group-members.drag-over {
+    background: rgba(100, 108, 255, 0.1);
+    border: 2px dashed #646cff;
+  }
+  
+  .group-info-section {
+    border-bottom: 1px solid #e0e0e0;
+  }
+  
+  .edit-group-info-btn {
+    background: rgba(100, 108, 255, 0.08);
+    color: #646cff;
+    border: 1px solid rgba(100, 108, 255, 0.3);
+  }
+  
+  .edit-group-info-btn:hover {
+    background: rgba(100, 108, 255, 0.15);
+    border-color: #646cff;
+  }
+  
+  .group-info-display {
+    background: #f8f8f8;
+    color: #333;
+    border: 1px solid #e8e8e8;
+  }
+  
+  .draggable-member {
+    background: #f8f8f8;
+    border: 1px solid #e8e8e8;
+  }
+  
+  .draggable-member:hover {
+    background: #f0f0f0;
+    border-color: #d0d0d0;
+  }
+  
+  /* 학생 식별 코드 입력 */
+  .code-input-card {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .code-input {
+    border: 2px solid #d0d0d0;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  
+  .code-input:focus {
+    border-color: #646cff;
+    box-shadow: 0 0 0 3px rgba(100, 108, 255, 0.1);
+  }
+  
+  /* 학생 관리 페이지 */
+  .students-list {
+    background: #ffffff;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  }
+  
+  .students-table-header {
+    background: #f5f5f5;
+    color: #1a1a1a;
+    border: 1px solid #e0e0e0;
+  }
+  
+  .student-row {
+    background: #ffffff;
+    border: 1px solid #e8e8e8;
+  }
+  
+  .student-row:hover {
+    background: #f8f8f8;
+    border-color: #d0d0d0;
+  }
+  
+  .student-code {
+    background: rgba(100, 108, 255, 0.15);
+    color: #646cff;
+  }
+  
+  .linked-status.linked {
+    background: rgba(52, 168, 83, 0.15);
+    color: #2d7d32;
+  }
+  
+  .linked-status.not-linked {
+    background: #f5f5f5;
+    color: #888;
+  }
+  
+  .empty-state {
+    color: #888;
+  }
+  
+  .student-code-display {
+    background: rgba(100, 108, 255, 0.15);
+    color: #646cff;
+    border: 1px solid rgba(100, 108, 255, 0.3);
+  }
+  
+  /* 스크롤바 */
+  .group-members.unassigned-group::-webkit-scrollbar-track {
+    background: #f0f0f0;
+  }
+  
+  .group-members.unassigned-group::-webkit-scrollbar-thumb {
+    background: rgba(100, 108, 255, 0.4);
+  }
+  
+  .group-members.unassigned-group::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 108, 255, 0.6);
+  }
+  
+  /* Footer */
   .app-footer {
-    border-top: 1px solid rgba(0, 0, 0, 0.1);
-    background: rgba(0, 0, 0, 0.02);
+    border-top: 1px solid #e0e0e0;
+    background: #f8f8f8;
   }
   
   .app-footer p {
-    color: rgba(0, 0, 0, 0.6);
+    color: #666;
+  }
+  
+  /* 로딩 및 에러 */
+  .loading {
+    color: #1a1a1a;
+  }
+  
+  .error-container {
+    color: #dc3545;
+  }
+  
+  /* 읽기 전용 텍스트 */
+  .read-the-docs {
+    color: #666;
   }
 }
